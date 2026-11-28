@@ -1,4 +1,4 @@
-const CACHE = 'jangbaguni-v1';
+const CACHE = 'jangbaguni-v2';
 const SHELL = ['/mobile/index.html', '/mobile/manifest.json'];
 
 self.addEventListener('install', e => {
