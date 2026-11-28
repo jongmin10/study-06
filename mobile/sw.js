@@ -1,5 +1,5 @@
-const CACHE = 'jangbaguni-v2';
-const SHELL = ['/mobile/index.html', '/mobile/manifest.json'];
+const CACHE = 'jangbaguni-v3';
+const SHELL = ['/mobile/index.html', '/mobile/manifest.json', '/vendor/supabase.js'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)));

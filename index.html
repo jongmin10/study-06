@@ -6,7 +6,7 @@
   <title>장바구니</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.2/+esm" crossorigin>
+  <script src="/vendor/supabase.js"></script>
   <style>
     :root {
       --bg:        #ffffff;
@@ -418,7 +418,7 @@
 </div>
 
 <script type="module">
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.2/+esm';
+const { createClient } = window.supabase;
 
 const sb = createClient(
   'https://ugowzkpuymwuqoqwkvfi.supabase.co',
